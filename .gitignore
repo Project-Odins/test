@@ -1,0 +1,11 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# macOS
+.DS_Store
